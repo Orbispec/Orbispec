@@ -1,0 +1,8 @@
+Orbispec (Orbispec Spectral Intelligence)
+Copyright 2026 Orbispec
+
+This project is licensed under the Apache License, Version 2.0.
+Derivative works, distillation workflows, and research experiments may build upon
+open-weight model families distributed under permissive licenses such as Apache 2.0
+(including OLMo, SmolLM3, LLM360 K2, and Gemma), with full attribution preserved
+in each model or dataset card.
