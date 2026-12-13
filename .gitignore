@@ -217,6 +217,14 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Orbispec local weights (stored on Hugging Face, never in Git)
+weights/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
 __marimo__/
 
 # Streamlit
